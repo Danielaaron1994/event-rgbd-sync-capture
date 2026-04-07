@@ -194,6 +194,4 @@ This preprocessing pipeline is the first stage of **E-SMPLX**, a system for real
 
 ---
 
-## Authors
 
-Hamed Fannan — Sheffield Hallam University
